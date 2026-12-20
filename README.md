@@ -2,7 +2,7 @@
 
 A comparative study of **BiLSTM, BiLSTM-PINN, and Transformer** models for next-day rainfall prediction across weather stations in India.
 
-## 📌 Overview
+## 📌 Overview and Details
 
 This project explores daily rainfall forecasting using exploratory data analysis (EDA), feature engineering, and deep-learning-based time-series modelling. The models are evaluated against climatology, persistence, and gradient-boosting baselines using a chronological train-validation-test split.
 
